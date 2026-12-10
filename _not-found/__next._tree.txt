@@ -1,3 +1,3 @@
 :HL["/profile/_next/static/chunks/0s57r6.1ya3m0.css","style"]
 :HL["/profile/gigith-signature.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":20,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"wkU0EWBbe4XbviujKjjsy"}
+0:{"tree":{"name":"","param":null,"prefetchHints":20,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"x8PRz6sXcnjRpwOk_aPZ9"}
